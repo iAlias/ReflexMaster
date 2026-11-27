@@ -1,5 +1,7 @@
 # Reflex Master
 
+[![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 ![Nuxt](https://img.shields.io/badge/Nuxt-3-00dc82)
 ![Vue](https://img.shields.io/badge/Vue-3-42b883)
 ![Test](https://img.shields.io/badge/test-Vitest-2a6e4e)
